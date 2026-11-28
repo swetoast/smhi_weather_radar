@@ -1,7 +1,5 @@
 # SMHI Weather Radar
 
-[HACS custom repository](https://hacs.xyz/docs/faq/custom_repositories)
-
 SMHI Weather Radar brings the SMHI Sweden composite radar into Home Assistant. See precipitation on a national or local map, check how close it is, and get an estimate of when it might reach your location. The integration also shows precipitation type, thunder probability and relevant SMHI weather warnings.
 
 ## Requirements
